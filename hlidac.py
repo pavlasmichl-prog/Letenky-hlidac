@@ -11,7 +11,7 @@ TRIP_DAYS = 13
 MAX_PRICE = 4500
 ONLY_DIRECT = False
 START_DATE = date(2027, 9, 1)
-LAST_DEPARTURE = date(2027, 10, 18)
+LAST_DEPARTURE = date(2027, 9, 2)
 
 ADULTS = 2
 CHILDREN = 2  # V případě potřeby upravte podle složení posádky
